@@ -10,7 +10,7 @@ AIML student (B.Tech, AKTU) on a mission to become a good programmer.
 ## Skills (in progress)
 C · C++
 
-## Currently learnimg
+## Currently learning
 - Git and Github
 - Python
   
